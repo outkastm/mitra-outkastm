@@ -1,0 +1,181 @@
+[en-us]
+name = "Mitra"
+auth = "a11delavar"
+descript = "Self-hosted calendar and task planner uniting events and tasks on one timeline, with drag-and-drop scheduling, subtasks, push reminders, two-way CalDAV/Google/Apple/Notion/Todoist sync, and MCP AI support."
+release_note = "Bundles Mitra v0.9.1 from official GitHub Container Registry (ghcr.io) image"
+important = "1. Runs as Docker container mitra-outkastm on port 3290 (UID/GID 1000:1000)<br/>2. Persistent SQLite database and attachments are stored under the app's DockerAppData folder (/data mounted to /app/data)<br/>3. Open http://NAS_IP:3290 to start planning immediately (no sign-in required by default; multi-user auth and calendar sync can be configured in settings)"
+
+[de-de]
+name = "Mitra"
+auth = "a11delavar"
+descript = "Selbstgehosteter Kalender- und Aufgabenplaner, der Termine und Aufgaben auf einer Zeitachse vereint — mit Drag-and-Drop-Planung, Unteraufgaben, Push-Erinnerungen, Zwei-Wege-Sync (CalDAV, Google, Apple, Notion, Todoist) und MCP-KI-Anbindung."
+release_note = "Enthält Mitra v0.9.1 vom offiziellen GitHub Container Registry (ghcr.io) Image"
+important = "1. Läuft als Docker-Container mitra-outkastm auf Port 3290 (UID/GID 1000:1000)<br/>2. Dauerhafte SQLite-Datenbank und Anhänge werden im DockerAppData-Ordner der App (/data gemountet auf /app/data) gespeichert<br/>3. Öffnen Sie http://NAS_IP:3290, um sofort loszulegen (standardmäßig ohne Anmeldung; Mehrbenutzer-Login und Kalendersynchronisierung lassen sich in den Einstellungen aktivieren)"
+
+[es-es]
+name = "Mitra"
+auth = "a11delavar"
+descript = "Calendario y planificador de tareas autoalojado que une eventos y tareas en una sola línea de tiempo, con planificación mediante arrastrar y soltar, subtareas, recordatorios push, sincronización bidireccional (CalDAV, Google, Apple, Notion, Todoist) y soporte MCP."
+release_note = "Incluye Mitra v0.9.1 desde la imagen oficial de GitHub Container Registry (ghcr.io)"
+important = "1. Se ejecuta como contenedor Docker mitra-outkastm en el puerto 3290 (UID/GID 1000:1000)<br/>2. La base de datos SQLite y los adjuntos persistentes se guardan en la carpeta DockerAppData de la app (/data montado en /app/data)<br/>3. Abra http://NAS_IP:3290 para empezar a planificar de inmediato (sin inicio de sesión por defecto; el acceso multiusuario y la sincronización se configuran en los ajustes)"
+
+[fr-fr]
+name = "Mitra"
+auth = "a11delavar"
+descript = "Calendrier et planificateur de tâches auto-hébergé réunissant événements et tâches sur une seule chronologie, avec glisser-déposer, sous-tâches, rappels push, synchronisation bidirectionnelle (CalDAV, Google, Apple, Notion, Todoist) et connecteurs IA MCP."
+release_note = "Intègre Mitra v0.9.1 depuis l'image officielle GitHub Container Registry (ghcr.io)"
+important = "1. S'exécute dans le conteneur Docker mitra-outkastm sur le port 3290 (UID/GID 1000:1000)<br/>2. La base de données SQLite et les pièces jointes sont stockées dans le dossier DockerAppData de l'app (/data monté sur /app/data)<br/>3. Ouvrez http://NAS_IP:3290 pour commencer immédiatement (aucune connexion requise par défaut ; l'authentification multi-utilisateurs et la synchronisation se configurent dans les paramètres)"
+
+[hu-hu]
+name = "Mitra"
+auth = "a11delavar"
+descript = "Önállóan üzemeltetett naptár- és feladattervező, amely egyetlen idővonalon egyesíti az eseményeket és feladatokat fogd-és-vidd tervezéssel, alfeladatokkal, push értesítésekkel, kétirányú CalDAV/Google/Apple/Notion/Todoist szinkronnal és MCP MI-támogatással."
+release_note = "A hivatalos GitHub Container Registry (ghcr.io) képfájlból származó Mitra v0.9.1 verziót tartalmazza"
+important = "1. A mitra-outkastm Docker-konténerként fut a 3290-es porton (UID/GID 1000:1000)<br/>2. A tartós SQLite-adatbázis és a mellékletek az alkalmazás DockerAppData mappájában (/data csatolva a /app/data útvonalra) tárolódnak<br/>3. Nyissa meg a http://NAS_IP:3290 címet az azonnali tervezéshez (alapértelmezés szerint bejelentkezés nélkül; a többfelhasználós belépés és a naptárszinkron a beállításokban kapcsolható be)"
+
+[it-it]
+name = "Mitra"
+auth = "a11delavar"
+descript = "Calendario e pianificatore di attività self-hosted che riunisce eventi e compiti su un'unica timeline, con pianificazione drag-and-drop, sottoattività, promemoria push, sincronizzazione bidirezionale (CalDAV, Google, Apple, Notion, Todoist) e supporto IA MCP."
+release_note = "Include Mitra v0.9.1 dall'immagine ufficiale GitHub Container Registry (ghcr.io)"
+important = "1. Viene eseguito come container Docker mitra-outkastm sulla porta 3290 (UID/GID 1000:1000)<br/>2. Il database SQLite e gli allegati persistenti sono salvati nella cartella DockerAppData dell'app (/data montato su /app/data)<br/>3. Apri http://NAS_IP:3290 per iniziare subito a pianificare (nessun accesso richiesto per impostazione predefinita; autenticazione multiutente e sincronizzazione sono configurabili nelle impostazioni)"
+
+[ja-jp]
+name = "Mitra"
+auth = "a11delavar"
+descript = "予定とタスクを1つのタイムラインで統合管理できるセルフホスト型カレンダー＆タスクプランナー。ドラッグ＆ドロップ計画、サブタスク、プッシュ通知、CalDAV/Google/Apple/Notion/Todoist双方向同期、MCP AI連携に対応します。"
+release_note = "公式 GitHub Container Registry (ghcr.io) イメージの Mitra v0.9.1 を同梱"
+important = "1. Dockerコンテナ mitra-outkastm としてポート3290（UID/GID 1000:1000）で動作します<br/>2. SQLiteデータベースと添付ファイルはアプリのDockerAppDataフォルダー（/data を /app/data にマウント）に保存されます<br/>3. http://NAS_IP:3290 を開いてすぐに利用開始できます（初期設定はログイン不要、複数ユーザー認証やカレンダー同期は設定から構成可能です）"
+
+[ko-kr]
+name = "Mitra"
+auth = "a11delavar"
+descript = "일정과 할 일을 하나의 타임라인에 통합한 셀프 호스팅 캘린더 및 작업 플래너로, 드래그 앤 드롭 일정 배치, 하위 작업, 푸시 알림, CalDAV/Google/Apple/Notion/Todoist 양방향 동기화 및 MCP AI 연동을 지원합니다."
+release_note = "공식 GitHub Container Registry (ghcr.io) 이미지의 Mitra v0.9.1 포함"
+important = "1. 포트 3290(UID/GID 1000:1000)에서 mitra-outkastm Docker 컨테이너로 실행됩니다<br/>2. SQLite 데이터베이스와 첨부 파일은 앱의 DockerAppData 폴더(/data -> /app/data 마운트)에 저장됩니다<br/>3. http://NAS_IP:3290 을 열어 바로 계획을 시작하세요(기본적으로 로그인 없이 사용 가능하며, 설정에서 다중 사용자 인증과 캘린더 동기화를 구성할 수 있습니다)"
+
+[pl-pl]
+name = "Mitra"
+auth = "a11delavar"
+descript = "Samodzielnie hostowany kalendarz i planer zadań łączący wydarzenia i zadania na jednej osi czasu, z planowaniem metodą przeciągnij i upuść, podzadaniami, powiadomieniami push, dwukierunkową synchronizacją (CalDAV, Google, Apple, Notion, Todoist) i obsługą MCP."
+release_note = "Zawiera Mitra v0.9.1 z oficjalnego obrazu GitHub Container Registry (ghcr.io)"
+important = "1. Działa jako kontener Docker mitra-outkastm na porcie 3290 (UID/GID 1000:1000)<br/>2. Baza danych SQLite i załączniki są zapisywane w folderze DockerAppData aplikacji (/data zamontowany w /app/data)<br/>3. Otwórz http://NAS_IP:3290, aby od razu rozpocząć planowanie (domyślnie bez logowania; logowanie wieloosobowe i synchronizację kalendarzy można włączyć w ustawieniach)"
+
+[pt-pt]
+name = "Mitra"
+auth = "a11delavar"
+descript = "Calendário e planeador de tarefas auto-hospedado que reúne eventos e tarefas numa única linha temporal, com agendamento por arrastar e largar, subtarefas, lembretes push, sincronização bidirecional (CalDAV, Google, Apple, Notion, Todoist) e suporte de IA MCP."
+release_note = "Inclui Mitra v0.9.1 a partir da imagem oficial do GitHub Container Registry (ghcr.io)"
+important = "1. Executa como contentor Docker mitra-outkastm na porta 3290 (UID/GID 1000:1000)<br/>2. A base de dados SQLite e os anexos persistentes são guardados na pasta DockerAppData da aplicação (/data montado em /app/data)<br/>3. Abra http://NAS_IP:3290 para começar a planear de imediato (sem início de sessão por predefinição; autenticação multiutilizador e sincronização de calendários podem ser configuradas nas definições)"
+
+[ru-ru]
+name = "Mitra"
+auth = "a11delavar"
+descript = "Самостоятельно размещаемый календарь и планировщик задач, объединяющий события и задачи на одной шкале времени, с перетаскиванием, подзадачами, push-напоминаниями, двусторонней синхронизацией (CalDAV, Google, Apple, Notion, Todoist) и поддержкой MCP."
+release_note = "Включает Mitra v0.9.1 из официального образа GitHub Container Registry (ghcr.io)"
+important = "1. Работает как Docker-контейнер mitra-outkastm на порту 3290 (UID/GID 1000:1000)<br/>2. База данных SQLite и вложения хранятся в папке DockerAppData приложения (/data смонтирован в /app/data)<br/>3. Откройте http://NAS_IP:3290 и начните планирование сразу (по умолчанию вход не требуется; многопользовательский режим и синхронизацию календарей можно настроить в параметрах)"
+
+[tr-tr]
+name = "Mitra"
+auth = "a11delavar"
+descript = "Etkinlikleri ve görevleri tek bir zaman çizelgesinde birleştiren; sürükle-bırak planlama, alt görevler, anlık bildirimler, çift yönlü CalDAV/Google/Apple/Notion/Todoist senkronizasyonu ve MCP yapay zeka desteği sunan kendi sunucunuzda barındırılan takvim ve görev planlayıcısı."
+release_note = "Resmi GitHub Container Registry (ghcr.io) imajından Mitra v0.9.1 sürümünü içerir"
+important = "1. 3290 numaralı bağlantı noktasında mitra-outkastm Docker kapsayıcısı olarak çalışır (UID/GID 1000:1000)<br/>2. Kalıcı SQLite veritabanı ve ekler uygulamanın DockerAppData klasöründe (/data -> /app/data bağlantısı) saklanır<br/>3. Hemen planlamaya başlamak için http://NAS_IP:3290 adresini açın (varsayılan olarak oturum açma gerekmez; çok kullanıcılı giriş ve takvim eşitlemesi ayarlardan yapılandırılabilir)"
+
+[zh-cn]
+name = "Mitra"
+auth = "a11delavar"
+descript = "将日程事件与待办任务融合在同一时间轴上的自托管日历与规划工具，支持拖拽排期、子任务与依赖、推送提醒、CalDAV/Google/Apple/Notion/Todoist 双向同步及 MCP AI 连接器。"
+release_note = "打包自官方 GitHub Container Registry (ghcr.io) 镜像 Mitra v0.9.1"
+important = "1. 作为 Docker 容器 mitra-outkastm 运行在 3290 端口（UID/GID 1000:1000）<br/>2. 持久化 SQLite 数据库与附件保存在应用的 DockerAppData 目录中（/data 挂载至 /app/data）<br/>3. 访问 http://NAS_IP:3290 即可直接使用（默认免登录单用户模式，可在设置中开启多用户登录与外部日历同步）"
+
+[zh-hk]
+name = "Mitra"
+auth = "a11delavar"
+descript = "將日程事件與待辦任務整合於同一時間軸的自託管日曆與規劃工具，支援拖曳排程、子任務與依賴、推送提醒、CalDAV/Google/Apple/Notion/Todoist 雙向同步及 MCP AI 連接器。"
+release_note = "封裝自官方 GitHub Container Registry (ghcr.io) 映像 Mitra v0.9.1"
+important = "1. 作為 Docker 容器 mitra-outkastm 運行於 3290 埠（UID/GID 1000:1000）<br/>2. 持久化 SQLite 資料庫與附件儲存在應用程式的 DockerAppData 資料夾中（/data 掛載至 /app/data）<br/>3. 前往 http://NAS_IP:3290 即可立即開始規劃（預設免登入單用戶模式，可於設定中啟用多用戶驗證與外部日曆同步）"
+
+[cs-cz]
+name = "Mitra"
+auth = "a11delavar"
+descript = "Samoobslužně hostovaný kalendář a plánovač úkolů spojující události a úkoly na jedné časové ose s plánováním přetahováním, podúkoly, push připomínkami, obousměrnou synchronizací (CalDAV, Google, Apple, Notion, Todoist) a podporou MCP AI."
+release_note = "Obsahuje Mitra v0.9.1 z oficiálního obrazu GitHub Container Registry (ghcr.io)"
+important = "1. Běží jako Docker kontejner mitra-outkastm na portu 3290 (UID/GID 1000:1000)<br/>2. Databáze SQLite a přílohy jsou uloženy ve složce DockerAppData aplikace (/data připojené k /app/data)<br/>3. Otevřete http://NAS_IP:3290 a začněte ihned plánovat (ve výchozím stavu bez přihlášení; víceuživatelské přihlášení a synchronizaci kalendářů lze nastavit v předvolbách)"
+
+[da-dk]
+name = "Mitra"
+auth = "a11delavar"
+descript = "Selvhostet kalender- og opgaveplanlægger, der samler begivenheder og opgaver på én tidslinje med træk-og-slip-planlægning, underopgaver, push-påmindelser, tovejssynkronisering (CalDAV, Google, Apple, Notion, Todoist) og MCP AI-understøttelse."
+release_note = "Indeholder Mitra v0.9.1 fra det officielle GitHub Container Registry (ghcr.io) image"
+important = "1. Kører som Docker-containeren mitra-outkastm på port 3290 (UID/GID 1000:1000)<br/>2. Vedvarende SQLite-database og vedhæftninger gemmes i appens DockerAppData-mappe (/data monteret til /app/data)<br/>3. Åbn http://NAS_IP:3290 for at begynde planlægningen med det samme (intet login krævet som standard; flerbrugerlogin og kalendersynkronisering kan konfigureres i indstillingerne)"
+
+[nl-nl]
+name = "Mitra"
+auth = "a11delavar"
+descript = "Zelfgehoste agenda- en takenplanner die afspraken en taken samenbrengt op één tijdlijn, met slepen-en-neerzetten, subtaken, pushmeldingen, tweerichtingssynchronisatie (CalDAV, Google, Apple, Notion, Todoist) en MCP AI-ondersteuning."
+release_note = "Bevat Mitra v0.9.1 van de officiële GitHub Container Registry (ghcr.io) image"
+important = "1. Draait als Docker-container mitra-outkastm op poort 3290 (UID/GID 1000:1000)<br/>2. Persistente SQLite-database en bijlagen worden opgeslagen in de DockerAppData-map van de app (/data gekoppeld aan /app/data)<br/>3. Open http://NAS_IP:3290 om direct te beginnen met plannen (standaard geen login vereist; meervoudige gebruikers en agendasynchronisatie zijn instelbaar via de instellingen)"
+
+[nb-no]
+name = "Mitra"
+auth = "a11delavar"
+descript = "Selvhostet kalender- og oppgaveplanlegger som samler hendelser og oppgaver på én tidslinje med dra-og-slipp-planlegging, deloppgaver, push-påminnelser, toveis synkronisering (CalDAV, Google, Apple, Notion, Todoist) og MCP KI-støtte."
+release_note = "Inkluderer Mitra v0.9.1 fra offisielt GitHub Container Registry (ghcr.io) image"
+important = "1. Kjører som Docker-beholderen mitra-outkastm på port 3290 (UID/GID 1000:1000)<br/>2. Vedvarende SQLite-database og vedlegg lagres i appens DockerAppData-mappe (/data montert til /app/data)<br/>3. Åpne http://NAS_IP:3290 for å begynne å planlegge med én gang (ingen innlogging kreves som standard; flerbrukerinnlogging og kalendersynkronisering kan settes opp i innstillingene)"
+
+[sv-se]
+name = "Mitra"
+auth = "a11delavar"
+descript = "Självhostad kalender- och uppgiftsplanerare som förenar händelser och uppgifter på samma tidslinje, med dra-och-släpp-planering, deluppgifter, push-påminnelser, tvåvägssynkronisering (CalDAV, Google, Apple, Notion, Todoist) och MCP AI-stöd."
+release_note = "Innehåller Mitra v0.9.1 från den officiella GitHub Container Registry (ghcr.io) avbildningen"
+important = "1. Körs som Docker-containern mitra-outkastm på port 3290 (UID/GID 1000:1000)<br/>2. Beständig SQLite-databas och bilagor lagras i appens DockerAppData-mapp (/data monterad till /app/data)<br/>3. Öppna http://NAS_IP:3290 för att börja planera direkt (ingen inloggning krävs som standard; fleranvändarinloggning och kalendersynk kan aktiveras i inställningarna)"
+
+[el-gr]
+name = "Mitra"
+auth = "a11delavar"
+descript = "Αυτοφιλοξενούμενο ημερολόγιο και εργαλείο σχεδιασμού εργασιών που ενώνει συμβάντα και εργασίες σε ένα ενιαίο χρονολόγιο, με drag-and-drop, υποεργασίες, ειδοποιήσεις push, αμφίδρομο συγχρονισμό (CalDAV, Google, Apple, Notion, Todoist) και υποστήριξη MCP AI."
+release_note = "Περιλαμβάνει το Mitra v0.9.1 από την επίσημη εικόνα του GitHub Container Registry (ghcr.io)"
+important = "1. Εκτελείται ως κοντέινερ Docker mitra-outkastm στη θύρα 3290 (UID/GID 1000:1000)<br/>2. Η βάση δεδομένων SQLite και τα συνημμένα αποθηκεύονται στον φάκελο DockerAppData της εφαρμογής (/data προσαρτημένο στο /app/data)<br/>3. Ανοίξτε το http://NAS_IP:3290 για άμεσο προγραμματισμό (δεν απαιτείται σύνδεση από προεπιλογή· η είσοδος πολλών χρηστών και ο συγχρονισμός ρυθμίζονται στις επιλογές)"
+
+[ro-ro]
+name = "Mitra"
+auth = "a11delavar"
+descript = "Calendar și planificator de sarcini auto-găzduit care unește evenimentele și sarcinile pe o singură cronologie, cu planificare drag-and-drop, subsarcini, notificări push, sincronizare bidirecțională (CalDAV, Google, Apple, Notion, Todoist) și suport AI MCP."
+release_note = "Include Mitra v0.9.1 din imaginea oficială GitHub Container Registry (ghcr.io)"
+important = "1. Rulează ca container Docker mitra-outkastm pe portul 3290 (UID/GID 1000:1000)<br/>2. Baza de date SQLite și atașamentele persistente sunt stocate în folderul DockerAppData al aplicației (/data montat la /app/data)<br/>3. Deschideți http://NAS_IP:3290 pentru a începe planificarea imediat (fără autentificare implicită; autentificarea multi-utilizator și sincronizarea calendarelor se configurează din setări)"
+
+[th-th]
+name = "Mitra"
+auth = "a11delavar"
+descript = "ปฏิทินและเครื่องมือวางแผนงานแบบโฮสต์เองที่รวมกิจกรรมและงานไว้บนไทม์ไลน์เดียวกัน พร้อมการลากวางจัดตาราง งานย่อย การแจ้งเตือนแบบพุช การซิงก์สองทาง (CalDAV, Google, Apple, Notion, Todoist) และการเชื่อมต่อ AI ผ่าน MCP"
+release_note = "รวม Mitra v0.9.1 จากอิมเมจ GitHub Container Registry (ghcr.io) อย่างเป็นทางการ"
+important = "1. ทำงานเป็นคอนเทนเนอร์ Docker mitra-outkastm บนพอร์ต 3290 (UID/GID 1000:1000)<br/>2. ฐานข้อมูล SQLite และไฟล์แนบจัดเก็บไว้ในโฟลเดอร์ DockerAppData ของแอป (/data เชื่อมต่อไปยัง /app/data)<br/>3. เปิด http://NAS_IP:3290 เพื่อเริ่มวางแผนได้ทันที (ไม่ต้องลงชื่อเข้าใช้ตามค่าเริ่มต้น สามารถตั้งค่าผู้ใช้หลายคนและการซิงก์ปฏิทินได้ในการตั้งค่า)"
+
+[vi-vn]
+name = "Mitra"
+auth = "a11delavar"
+descript = "Ứng dụng lịch và lập kế hoạch công việc tự lưu trữ hợp nhất sự kiện và tác vụ trên cùng một dòng thời gian, hỗ trợ kéo thả, tác vụ phụ, thông báo đẩy, đồng bộ hai chiều (CalDAV, Google, Apple, Notion, Todoist) và kết nối AI MCP."
+release_note = "Đóng gói Mitra v0.9.1 từ image GitHub Container Registry (ghcr.io) chính thức"
+important = "1. Chạy dưới dạng container Docker mitra-outkastm trên cổng 3290 (UID/GID 1000:1000)<br/>2. Cơ sở dữ liệu SQLite và tệp đính kèm bền vững được lưu trong thư mục DockerAppData của ứng dụng (/data gắn vào /app/data)<br/>3. Mở http://NAS_IP:3290 để bắt đầu lập kế hoạch ngay (mặc định không cần đăng nhập; có thể bật đăng nhập nhiều người dùng và đồng bộ lịch trong cài đặt)"
+
+[id-id]
+name = "Mitra"
+auth = "a11delavar"
+descript = "Kalender dan perencana tugas self-hosted yang menyatukan acara dan tugas dalam satu linimasa, lengkap dengan penjadwalan seret-dan-lepas, subtugas, pengingat push, sinkronisasi dua arah (CalDAV, Google, Apple, Notion, Todoist), dan dukungan AI MCP."
+release_note = "Menyertakan Mitra v0.9.1 dari image resmi GitHub Container Registry (ghcr.io)"
+important = "1. Berjalan sebagai kontainer Docker mitra-outkastm pada port 3290 (UID/GID 1000:1000)<br/>2. Basis data SQLite dan lampiran persisten disimpan di folder DockerAppData aplikasi (/data dipasang ke /app/data)<br/>3. Buka http://NAS_IP:3290 untuk langsung mulai merencanakan (tanpa login secara default; autentikasi multipengguna dan sinkronisasi kalender dapat diatur di pengaturan)"
+
+[ar-sa]
+name = "Mitra"
+auth = "a11delavar"
+descript = "تقويم ومخطط مهام مستضاف ذاتياً يجمع الأحداث والمهام على خط زمني واحد، مع التخطيط بالسحب والإفلات والمهام الفرعية وتنبيهات الدفع والمزامنة ثنائية الاتجاه (CalDAV وGoogle وApple وNotion وTodoist) ودعم الذكاء الاصطناعي عبر MCP."
+release_note = "يتضمن Mitra v0.9.1 من صورة GitHub Container Registry (ghcr.io) الرسمية"
+important = "1. يعمل كحاوية Docker باسم mitra-outkastm على المنفذ 3290 (UID/GID 1000:1000)<br/>2. تُحفظ قاعدة بيانات SQLite والمرفقات الدائمة في مجلد DockerAppData الخاص بالتطبيق (يُربط /data بالمسار /app/data)<br/>3. افتح http://NAS_IP:3290 لبدء التخطيط فوراً (لا يلزم تسجيل الدخول افتراضياً؛ ويمكن تفعيل تسجيل دخول متعدد المستخدمين ومزامنة التقاويم من الإعدادات)"
+
+[he-il]
+name = "Mitra"
+auth = "a11delavar"
+descript = "יומן ומתכנן משימות באירוח עצמי המאחד אירועים ומשימות על ציר זמן אחד, עם תכנון בגרירה ושחרור, תתי-משימות, תזכורות דחיפה, סנכרון דו-כיווני (CalDAV, Google, Apple, Notion, Todoist) ותמיכת AI ב-MCP."
+release_note = "כולל את Mitra v0.9.1 מתמונת GitHub Container Registry (ghcr.io) הרשמית"
+important = "1. פועל כמכולת Docker בשם mitra-outkastm בפורט 3290 (UID/GID 1000:1000)<br/>2. מסד הנתונים SQLite והקבצים המצורפים נשמרים בתיקיית DockerAppData של האפליקציה (/data מחובר אל /app/data)<br/>3. פתח את http://NAS_IP:3290 כדי להתחיל לתכנן מיד (ללא צורך בהתחברות כברירת מחדל; ניתן להגדיר כניסת משתמשים מרובים וסנכרון יומנים בהגדרות)"
